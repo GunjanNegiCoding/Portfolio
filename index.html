@@ -7,21 +7,19 @@
   <meta name="description" content="Gunjan Negi - UI/UX Designer crafting web and mobile experiences at the intersection of technology and psychology." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <!-- Navigation -->
   <header class="nav" id="nav">
-    <a href="#hero" class="nav__brand">gunjan<span>.</span></a>
-    <nav class="nav__links">
+    <a href="#hero" class="nav__brand">gunjan.</a>
+    <nav class="nav__links" id="navLinks">
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
       <a href="#contact" class="nav__cta">Contact</a>
     </nav>
-    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
   </header>
 
   <main>
@@ -29,81 +27,201 @@
     <section class="hero" id="hero">
       <div class="hero__inner">
         <div class="hero__text">
-          <p class="hero__tag">UI/UX Designer · Available for work</p>
-          <h1 class="hero__title">
-            I don't start with the screen. <span class="grad">I start with the problem.</span> 
-           
-          </h1>
-          
-          <p class="hero__sub">
-           I'm Gunjan, a UI/UX Designer who enjoys understanding user behavior, finding the real problems behind their struggles, and creating practical solutions that add value to both users and businesses.
-          </p>
+          <p class="hero__intro">Hello, I'm Gunjan</p>
+          <h1 class="hero__title">I design intuitive digital experiences that solve real problems.</h1>
+          <p class="hero__sub">Product Designer with a UX-first approach and a background in Computer Science.</p>
           <div class="hero__actions">
-            <a href="#projects" class="btn btn--primary">View Projects</a>
-            <a href="https://drive.google.com/file/d/1sq4WCtSdEfW-H31yv53VI0bin40gyocU/view?usp=drive_link" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="#projects" class="btn btn--primary">
+              Explore My Work
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><path d="m14 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Let's Connect</a>
+            <a href="https://drive.google.com/file/d/1sq4WCtSdEfW-H31yv53VI0bin40gyocU/view?usp=drive_link" class="hero__resume" target="_blank" rel="noopener noreferrer">
+              Resume
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6"/><path d="M8 6h10v10"/></svg>
+            </a>
           </div>
         </div>
         <div class="hero__photo">
-          <div class="hero__photo-frame">
-            <img src="assets/gunjan.png" alt="Portrait of Gunjan Negi" />
-          </div>
-          <span class="hero__blob hero__blob--1"></span>
-          <span class="hero__blob hero__blob--2"></span>
+          <img
+            src="assets/gunjan-portrait-960.webp"
+            srcset="assets/gunjan-portrait-480.webp 480w, assets/gunjan-portrait-960.webp 960w"
+            sizes="(max-width: 640px) 180px, (max-width: 960px) 220px, 330px"
+            width="960" height="1136" fetchpriority="high"
+            alt="Portrait of Gunjan Negi" />
         </div>
       </div>
     </section>
 
     <!-- Projects -->
-    <section class="section projects" id="projects">
-      <div class="section__head">
-        <span class="eyebrow">Selected work</span>
-        <h2 class="section__title">Projects</h2>
-        <p class="section__intro">A look at two projects where research, structure and visual design come together to solve real problems.</p>
-      </div>
-
-      <div class="projects__grid">
-
-        <a class="project project--cover" href="https://www.figma.com/proto/Zce1yLXCZRepnROIXUlQZX/Saathi?node-id=637-2273&t=iCLK057eHusdl6qh-0&scaling=scale-down&content-scaling=fixed&page-id=264%3A543"  style="--cover: url('assets/saathi.png')">
-          <div class="project__overlay">
-            <span class="project__type">UI/UX Case Study</span>
-            <div class="project__body">
-              <h3 class="project__title">Saathi - You're Not Alone in This</h3>
-              
-              <ul class="project__tags">
-                <li>UX Research</li>
-                <li>User Flows</li>
-                <li>Information Architecture</li>
-                <li>Prototyping</li>
-              </ul>
-              <span class="project__link">
-                View Project
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-              </span>
-            </div>
+    <section class="projects" id="projects">
+      <div class="section projects__inner">
+        <div class="section__head projects__head">
+          <span class="eyebrow">Selected work &nbsp;·&nbsp; 2024–2026</span>
+          <h2 class="section__title"><span>Beyond the interface.</span> <span>Into the experience.</span></h2>
+          <div class="projects__intro">
+            <p class="section__intro">A selection of digital products and experiences shaped by user needs, thoughtful structure and meaningful design decisions.</p>
+            <p class="projects__count">04 Projects</p>
           </div>
-        </a>
+        </div>
 
-        <a class="project project--cover" href="https://www.behance.net/gallery/243578603/Mindspark-Freelance-project" target="_blank" rel="noopener" style="--cover: url('assets/mindspark.png')">
-          <div class="project__overlay">
-            <span class="project__type">UI/UX Case Study</span>
-            <div class="project__body">
-              <h3 class="project__title">MindSpark Education</h3>
-             
-              <ul class="project__tags">
-                <li>UX Research</li>
-                <li>User Flows</li>
-                <li>Information Architecture</li>
-                <li>Prototyping</li>
-              </ul>
-              <span class="project__link">
-                View on Behance
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-              </span>
+        <div class="projects__list">
+
+          <!-- 01 — Gullak -->
+          <article class="project project--gullak" aria-labelledby="project-gullak">
+            <header class="project__info">
+              <div class="project__heading">
+                <p class="project__meta">
+                  <span class="project__number">01</span>
+                  <span class="project__label">Concept Project</span>
+                </p>
+                <h3 class="project__title" id="project-gullak">Gullak</h3>
+                <p class="project__subtitle">Personal Finance Management App</p>
+              </div>
+              <div class="project__summary">
+                <p class="project__desc">A smarter way to organise money around everyday priorities.</p>
+                <ul class="project__tags">
+                  <li>Fintech</li>
+                  <li>Mobile App</li>
+                  <li>Product Design</li>
+                </ul>
+              </div>
+            </header>
+            <figure class="project__visual">
+              <img
+                class="project__composite"
+                src="assets/projects/gullak-1400.webp"
+                srcset="assets/projects/gullak-900.webp 900w, assets/projects/gullak-1400.webp 1400w"
+                sizes="(max-width: 640px) 155vw, 650px"
+                width="1400" height="1206" loading="lazy" decoding="async"
+                alt="Three Gullak app screens: setting up a monthly budget, the home screen with the amount left to spend, and a monthly spending breakdown" />
+              <figcaption class="project__caption">Set Up Budget · Home · Spending</figcaption>
+            </figure>
+          </article>
+
+          <!-- 02 — SVISIONTEK -->
+          <article class="project project--svisiontek" aria-labelledby="project-svisiontek">
+            <header class="project__info">
+              <div class="project__heading">
+                <p class="project__meta">
+                  <span class="project__number">02</span>
+                  <span class="project__label">Real Client Project</span>
+                </p>
+                <h3 class="project__title" id="project-svisiontek">SVISIONTEK</h3>
+                <p class="project__subtitle">Corporate Website Design</p>
+              </div>
+              <div class="project__summary">
+                <p class="project__desc">Creating a structured digital presence for a technology consulting company.</p>
+                <ul class="project__tags">
+                  <li>Corporate Website</li>
+                  <li>UI/UX Design</li>
+                  <li>Responsive Web</li>
+                </ul>
+                <a class="project__link" href="https://svisiontek.com/" target="_blank" rel="noopener noreferrer">
+                  View Live Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </header>
+            <div class="project__visual">
+              <img
+                class="project__shot"
+                src="assets/projects/svisiontek-home-1080.webp"
+                srcset="assets/projects/svisiontek-home-720.webp 720w, assets/projects/svisiontek-home-1080.webp 1080w"
+                sizes="(max-width: 640px) 86vw, (max-width: 1120px) 42vw, 450px"
+                width="1080" height="1226" loading="lazy" decoding="async"
+                alt="SVISIONTEK homepage introducing AI-first applications for businesses" />
+              <img
+                class="project__shot"
+                src="assets/projects/svisiontek-industry-1080.webp"
+                srcset="assets/projects/svisiontek-industry-720.webp 720w, assets/projects/svisiontek-industry-1080.webp 1080w"
+                sizes="(max-width: 640px) 86vw, (max-width: 1120px) 42vw, 450px"
+                width="1080" height="1226" loading="lazy" decoding="async"
+                alt="SVISIONTEK industry page describing the sectors the company serves" />
             </div>
-          </div>
-        </a>
+          </article>
 
-        
+          <!-- 03 — Saathi -->
+          <article class="project project--saathi" aria-labelledby="project-saathi">
+            <header class="project__info">
+              <div class="project__heading">
+                <p class="project__meta">
+                  <span class="project__number">03</span>
+                  <span class="project__label">Concept Project</span>
+                  <span class="project__status">Design in Progress</span>
+                </p>
+                <h3 class="project__title" id="project-saathi">Saathi</h3>
+                <p class="project__subtitle">Health Guidance &amp; Expert Discovery Platform</p>
+              </div>
+              <div class="project__summary">
+                <p class="project__desc">Helping people find the right health guidance when they don&rsquo;t know where to start.</p>
+                <ul class="project__tags">
+                  <li>Health Tech</li>
+                  <li>Mobile App</li>
+                  <li>UX Design</li>
+                </ul>
+                <a class="project__link" href="https://www.figma.com/proto/Zce1yLXCZRepnROIXUlQZX/Saathi?node-id=637-2273&amp;t=iCLK057eHusdl6qh-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=264%3A543" target="_blank" rel="noopener noreferrer">
+                  View Prototype
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </header>
+            <ul class="project__visual" aria-label="Saathi onboarding screens">
+              <li><img class="project__shot" src="assets/projects/saathi-splash-660.webp" width="660" height="1410" loading="lazy" decoding="async" alt="Saathi splash screen with the logo" /></li>
+              <li><img class="project__shot" src="assets/projects/saathi-onboarding-1-660.webp" width="660" height="1410" loading="lazy" decoding="async" alt="Onboarding screen: You&rsquo;re not alone in this" /></li>
+              <li><img class="project__shot" src="assets/projects/saathi-onboarding-2-660.webp" width="660" height="1410" loading="lazy" decoding="async" alt="Onboarding screen: People you can actually trust" /></li>
+              <li><img class="project__shot" src="assets/projects/saathi-onboarding-3-660.webp" width="660" height="1410" loading="lazy" decoding="async" alt="Onboarding screen: Not sure what&rsquo;s wrong? That&rsquo;s okay" /></li>
+            </ul>
+          </article>
+
+          <!-- 04 — APTELO -->
+          <article class="project project--aptelo" aria-labelledby="project-aptelo">
+            <header class="project__info">
+              <div class="project__heading">
+                <p class="project__meta">
+                  <span class="project__number">04</span>
+                  <span class="project__label">Real Client Project</span>
+                </p>
+                <h3 class="project__title" id="project-aptelo">APTELO</h3>
+                <p class="project__subtitle">Education Platform — UI/UX Design</p>
+              </div>
+              <div class="project__summary">
+                <p class="project__desc">Designing a career assessment experience that connects students with clearer career direction.</p>
+                <ul class="project__tags">
+                  <li>EdTech</li>
+                  <li>Web Platform</li>
+                  <li>Dashboard Design</li>
+                </ul>
+                <a class="project__link" href="https://www.behance.net/gallery/243578603/Mindspark-Freelance-project" target="_blank" rel="noopener noreferrer">
+                  View on Behance
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </header>
+            <div class="project__visual">
+              <img
+                class="project__shot project__shot--lead"
+                src="assets/projects/aptelo-home-1848.webp"
+                srcset="assets/projects/aptelo-home-960.webp 960w, assets/projects/aptelo-home-1848.webp 1848w"
+                sizes="(max-width: 1120px) 88vw, 926px"
+                width="1848" height="1073" loading="lazy" decoding="async"
+                alt="APTELO homepage: AI-powered career assessment for students and job seekers" />
+              <figure>
+                <img class="project__shot" src="assets/projects/aptelo-dashboard-864.webp" width="864" height="650" loading="lazy" decoding="async" alt="Student dashboard showing assessment progress and profile completion" />
+                <figcaption class="project__caption">Student dashboard</figcaption>
+              </figure>
+              <figure>
+                <img class="project__shot" src="assets/projects/aptelo-personality-864.webp" width="864" height="650" loading="lazy" decoding="async" alt="Personality traits summary with a score bar for each trait" />
+                <figcaption class="project__caption">Personality summary</figcaption>
+              </figure>
+              <figure>
+                <img class="project__shot" src="assets/projects/aptelo-matches-864.webp" width="864" height="650" loading="lazy" decoding="async" alt="Career matches page listing six recommended fields" />
+                <figcaption class="project__caption">Career matches</figcaption>
+              </figure>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
 

@@ -4,7 +4,7 @@ A simple, single-page portfolio built with plain **HTML, CSS, and JavaScript**.
 
 ## Sections
 1. **Hero** — quick intro to who Gunjan is
-2. **Projects** — MindSpark Education + Digital Agency Landing Page Redesign (Behance)
+2. **Projects** — Gullak, SVISIONTEK, Saathi, APTELO (images in `assets/projects/`)
 3. **Tools** — Figma, Jitter, Framer, Canva, VN Editor
 4. **About** — design philosophy with LinkedIn & YouTube links
 5. **Contact** — email and phone
@@ -30,4 +30,4 @@ Then visit `http://localhost:8000`.
 - `index.html` — page structure
 - `styles.css` — styling and responsive layout
 - `script.js` — mobile menu, sticky nav, scroll reveal
-- `assets/gunjan.png` — profile photo
+- `assets/gunjan-portrait-*.webp` — profile photo
